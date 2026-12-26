@@ -8,10 +8,10 @@
     <!-- .nuget-Package: -->
     <PackageId>FolkerKinzel.VCards</PackageId>
     <Product>FolkerKinzel.VCards</Product>
-    <Version>8.2.0</Version>
-    <FileVersion>8.2.0.12</FileVersion>
+    <Version>8.2.1</Version>
+    <FileVersion>8.2.1.5</FileVersion>
     <AssemblyVersion>8.0.0.0</AssemblyVersion>
-    <PackageReleaseNotes>https://github.com/FolkerKinzel/VCards/releases/tag/v8.2.0</PackageReleaseNotes>
+    <PackageReleaseNotes>https://github.com/FolkerKinzel/VCards/releases/tag/v8.2.1</PackageReleaseNotes>
     <PackageTags>vCard VCF</PackageTags>
     <Description>.NET library for reading, writing, and converting VCF files (vCards)</Description>
     <Authors>Folker Kinzel</Authors>
@@ -139,8 +139,8 @@
     <None Remove="TextFile1.txt" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="FolkerKinzel.DataUrls" Version="2.0.7" />
-    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="10.0.300">
+    <PackageReference Include="FolkerKinzel.DataUrls" Version="2.0.8" />
+    <PackageReference Include="Microsoft.SourceLink.GitHub" Version="11.0.101">
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
@@ -153,7 +153,7 @@
     <PackageReference Include="Portable.System.DateTimeOnly" Version="9.0.2" />
   </ItemGroup>
   <ItemGroup Condition="'$(TargetFramework)' == 'net462' Or '$(TargetFramework)' == 'netstandard2.0'">
-    <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" Version="10.0.9" />
+    <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" Version="11.0.1" />
   </ItemGroup>
   <ItemGroup>
     <Compile Update="Resources\Res.Designer.cs">
